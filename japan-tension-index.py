@@ -192,7 +192,7 @@ st.download_button(
     mime="application/json"
 )
 
-st.info("Prediction logged. Share this URL for proof.")2025-11-11 12:43:06.790 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+st.info("Prediction logged. Share this URL for proof.")st.info("Prediction logged. Share this URL for proof.")
 Traceback (most recent call last):
   File "<string>", line 21, in <module>
   File "<frozen _collections_abc>", line 807, in get
